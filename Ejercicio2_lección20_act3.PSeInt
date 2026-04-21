@@ -1,0 +1,12 @@
+Algoritmo Actividad3Lección20Ejercicio2
+	Definir nota Como Real
+	
+	Escribir "Ingrese la calificación:"
+	Leer nota
+	
+	Si nota >= 60 Entonces
+		Escribir "Aprobado"
+	SiNo
+		Escribir "Reprobado"
+	FinSi
+FinAlgoritmo

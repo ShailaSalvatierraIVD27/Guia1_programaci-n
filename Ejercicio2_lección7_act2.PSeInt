@@ -1,0 +1,24 @@
+Algoritmo Actividad2Lección7Ejercicio2
+	Definir nota Como Real
+	
+	Escribir "Ingrese la calificación:"
+	Leer nota
+	
+	Si nota < 60
+		Escribir "Deficiente"
+	SiNo
+		Si nota < 70
+			Escribir "Regular"
+	SiNo
+		Si nota < 80
+				Escribir "Bien"
+	SiNo
+		Si nota < 90
+					Escribir "Muy bien"
+	SiNo
+		Escribir "Excelente"
+	FinSi
+	FinSi
+	FinSi
+	FinSi
+FinAlgoritmo

@@ -1,0 +1,26 @@
+Algoritmo Actividad3Lección7Ejercicio1
+	Definir dia, mes Como Entero
+	
+	Escribir "Ingrese el día:"
+	Leer dia
+	Escribir "Ingrese el mes del 1 al 12:"
+	Leer mes
+	
+	Si (mes = 12 Y dia >= 21) O (mes = 1) O (mes = 2) O (mes = 3 Y dia <= 20)
+		Escribir "Es Invierno"
+	SiNo
+		Si (mes = 3 Y dia >= 21) O (mes = 4) O (mes = 5) O (mes = 6 Y dia <= 20)
+			Escribir "Es Primavera"
+		SiNo
+			Si (mes = 6 Y dia >= 21) O (mes = 7) O (mes = 8) O (mes = 9 Y dia <= 20)
+				Escribir "Es Verano"
+			SiNo
+				Si (mes = 9 Y dia >= 21) O (mes = 10) O (mes = 11) O (mes = 12 Y dia <= 20)
+					Escribir "Es Otoño"
+				SiNo
+					Escribir "Fecha inválida"
+				FinSi
+			FinSi
+		FinSi
+	FinSi
+FinAlgoritmo

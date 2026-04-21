@@ -1,0 +1,24 @@
+Algoritmo Actividad2Lección7Ejercicio1
+	Definir opcion Como Entero
+	
+	Escribir "Bienvenido al buzón de voz"
+	Escribir "1. Ventas"
+	Escribir "2. Soporte técnico"
+	Escribir "3. Facturación"
+	Escribir "4. Hablar con un operador"
+	Escribir "Seleccione una opción:"
+	Leer opcion
+	
+	Segun opcion Hacer
+		1:
+			Escribir "Ventas"
+		2:
+			Escribir "Soporte técnico"
+		3:
+			Escribir "Facturación"
+		4:
+			Escribir "Conectando con un operador..."
+		De Otro Modo:
+			Escribir "Opción no válida"
+	FinSegun
+FinAlgoritmo

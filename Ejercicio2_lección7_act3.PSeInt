@@ -1,0 +1,26 @@
+Algoritmo Actividad3Lección7Ejercicio2
+	Definir a, b, c Como Real
+	
+	Escribir "Ingrese el primer ángulo:"
+	Leer a
+	Escribir "Ingrese el segundo ángulo:"
+	Leer b
+	Escribir "Ingrese el tercer ángulo:"
+	Leer c
+	
+	Si a + b + c = 180 Entonces
+		
+		Si a = 60 Y b = 60 Y c = 60
+			Escribir "Triángulo Equilátero"
+		SiNo
+			Si a = b O a = c O b = c
+				Escribir "Triángulo Isósceles"
+			SiNo
+				Escribir "Triángulo Escaleno"
+			FinSi
+		FinSi
+		
+	SiNo
+		Escribir "No es un triángulo válido"
+	FinSi
+FinAlgoritmo
